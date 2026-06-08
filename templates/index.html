@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WineAI | Wine Quality Prediction</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet">
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+
+<nav>
+<div class="logo">🍷 WineAI</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#predict">Predict</a></li>
+</ul>
+</nav>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>
+Predict Wine Quality
+<span>Using AI</span>
+</h1>
+
+<p>
+Advanced Machine Learning powered wine quality analysis
+with instant prediction and analytics.
+</p>
+
+<a href="#predict" class="hero-btn">
+Try Prediction
+</a>
+
+</div>
+
+<div class="hero-image">
+
+<div class="wine-card">
+🍷
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat">
+<h2>1143+</h2>
+<p>Wine Records</p>
+</div>
+
+<div class="stat">
+<h2>11</h2>
+<p>Features</p>
+</div>
+
+<div class="stat">
+<h2>72%</h2>
+<p>Accuracy</p>
+</div>
+
+</section>
+
+<section class="features" id="features">
+
+<h2 data-aos="fade-up">
+Why WineAI?
+</h2>
+
+<div class="feature-grid">
+
+<div class="feature-card" data-aos="zoom-in">
+<h3>🤖 AI Prediction</h3>
+<p>Random Forest based wine quality analysis.</p>
+</div>
+
+<div class="feature-card" data-aos="zoom-in">
+<h3>⚡ Fast Results</h3>
+<p>Instant quality prediction.</p>
+</div>
+
+<div class="feature-card" data-aos="zoom-in">
+<h3>📊 Analytics</h3>
+<p>Data driven insights and quality score.</p>
+</div>
+
+<div class="feature-card" data-aos="zoom-in">
+<h3>🔍 Accurate</h3>
+<p>Trained on WineQT Dataset.</p>
+</div>
+
+<div class="feature-card" data-aos="zoom-in">
+<h3>📱 Responsive</h3>
+<p>Works perfectly on all devices.</p>
+</div>
+
+<div class="feature-card" data-aos="zoom-in">
+<h3>🚀 Modern UI</h3>
+<p>Glassmorphism powered interface.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="predict-section" id="predict">
+
+<div class="predict-card">
+
+<h2>Wine Analysis Dashboard</h2>
+
+<form action="/predict" method="POST">
+
+<div class="input-grid">
+
+<input type="number" step="any" name="fixed_acidity" placeholder="Fixed Acidity" required>
+
+<input type="number" step="any" name="volatile_acidity" placeholder="Volatile Acidity" required>
+
+<input type="number" step="any" name="citric_acid" placeholder="Citric Acid" required>
+
+<input type="number" step="any" name="residual_sugar" placeholder="Residual Sugar" required>
+
+<input type="number" step="any" name="chlorides" placeholder="Chlorides" required>
+
+<input type="number" step="any" name="free_sulfur_dioxide" placeholder="Free Sulfur Dioxide" required>
+
+<input type="number" step="any" name="total_sulfur_dioxide" placeholder="Total Sulfur Dioxide" required>
+
+<input type="number" step="any" name="density" placeholder="Density" required>
+
+<input type="number" step="any" name="ph" placeholder="pH" required>
+
+<input type="number" step="any" name="sulphates" placeholder="Sulphates" required>
+
+<input type="number" step="any" name="alcohol" placeholder="Alcohol %" required>
+
+</div>
+
+<button type="submit">
+Analyze Wine
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+<p>
+Made by Mayank Sinha | Wine Quality Prediction using Machine Learning
+</p>
+</footer>
+
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+<script>
+AOS.init({
+duration:1000,
+once:true
+});
+</script>
+
+</body>
+</html>
